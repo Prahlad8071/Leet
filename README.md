@@ -116,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/Prahlad8071/Leet/tree/master/0011-container-with-most-water) |
 | [0905-sort-array-by-parity](https://github.com/Prahlad8071/Leet/tree/master/0905-sort-array-by-parity) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Prahlad8071/Leet/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Prahlad8071/Leet/tree/master/3884-first-matching-character-from-both-ends) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -140,4 +141,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/Prahlad8071/Leet/tree/master/0070-climbing-stairs) |
+## String
+|  |
+| ------- |
+| [3884-first-matching-character-from-both-ends](https://github.com/Prahlad8071/Leet/tree/master/3884-first-matching-character-from-both-ends) |
 <!---LeetCode Topics End-->
