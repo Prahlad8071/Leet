@@ -11,7 +11,7 @@ public:
     }
     int rob(vector<int>& nums) {
         int n = nums.size();
-        vector<int>dp(n+1,-1);
+        vector<int>dp(n,-1);
         int ans = solve(nums,n-1,dp);
         return ans;
     }
