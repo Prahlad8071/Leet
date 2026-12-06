@@ -90,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/Prahlad8071/Leet/tree/master/0005-longest-palindromic-substring) |
 | [0070-climbing-stairs](https://github.com/Prahlad8071/Leet/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Prahlad8071/Leet/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0198-house-robber](https://github.com/Prahlad8071/Leet/tree/master/0198-house-robber) |
@@ -117,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/Prahlad8071/Leet/tree/master/0005-longest-palindromic-substring) |
 | [0011-container-with-most-water](https://github.com/Prahlad8071/Leet/tree/master/0011-container-with-most-water) |
 | [0905-sort-array-by-parity](https://github.com/Prahlad8071/Leet/tree/master/0905-sort-array-by-parity) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Prahlad8071/Leet/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -148,5 +150,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/Prahlad8071/Leet/tree/master/0005-longest-palindromic-substring) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Prahlad8071/Leet/tree/master/3884-first-matching-character-from-both-ends) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/Prahlad8071/Leet/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
